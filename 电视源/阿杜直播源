@@ -6,8 +6,11 @@ TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
 TVBS娱乐新闻,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 TVB无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 凤凰中文,https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 凤凰资讯,https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
+凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 翡翠台,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
 
 台湾,#genre#,DE=3
@@ -15,11 +18,13 @@ TVB无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 三立台湾,https://hrtv.118138.xyz/hr/5LiJ56uL5Y-w5rm-.m3u8
 三立综合,https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
 中天新闻,https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
+中天新闻,http://nmk.ioapk.com:5050/of-4gtv-4gtv009/index.m3u8?proxy=true
 中天娱乐,https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
 中天综合,https://hrtv.118138.xyz/hr/5Lit5aSp57u85ZCI.m3u8
 东森新闻,https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 东森综合,https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
 非凡新闻,https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
+非凡新闻,http://167.88.62.43:64018/0.ts
 Mnews镜新闻,https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
 民视,https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
 民视台湾,https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
@@ -37,6 +42,7 @@ Mnews镜新闻,https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
 年代新闻,https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
 猪哥亮歌厅秀,https://hrtv.118138.xyz/hr/54yq5ZOl5Lqu5q2M5Y6F56eA.m3u8
 纬来综合,https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8
+寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 
 央视,#genre#,DE=3
 CCTV1综合,http://8.137.121.66:20241/608807420
@@ -66,6 +72,7 @@ CGTN,http://8.137.121.66:20241/609006446
 老故事,http://8.137.121.66:20241/884121956
 发现之旅,http://8.137.121.66:20241/624878970
 CGTN,http://8.137.121.66:20241/609017205
+
 卫视,#genre#,DE=3
 东方卫视,http://8.137.121.66:20241/651632648
 江苏卫视,http://8.137.121.66:20241/623899368
@@ -89,6 +96,7 @@ CGTN,http://8.137.121.66:20241/609017205
 重庆卫视,http://8.137.121.66:20241/738910914
 三沙卫视,http://8.137.121.66:20241/961023778
 黑龙江卫视,http://8.137.121.66:20241/738906901
+
 地方,#genre#,DE=3
 上视新闻综合,http://8.137.121.66:20241/651632657
 上视东方影视,http://8.137.121.66:20241/617290047
